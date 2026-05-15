@@ -1,4 +1,4 @@
-This is a wiki about how I designed CT5016's Assignment 2 Indian AdventureCore level. Unfortunately no help or attempt to design Level 2 was made by the other member of the team, so it is only me. 
+This is a wiki about how I designed CT5016's Assignment 2 Indian AdventureCore level. Unfortunately, no help or attempt to design Level 2 was made by the other member of the team, so it is only me. 
 
 # Design Research
 
@@ -43,7 +43,6 @@ One specific problem that was solved involved the start of the level. The start 
 <img width="1157" height="542" alt="image" src="https://github.com/user-attachments/assets/80a57e90-2e96-4b52-a729-9220c3181f22" />
 _Before the changes..._
 
-
 <img width="998" height="531" alt="image" src="https://github.com/user-attachments/assets/75a9b6c4-a2fd-4890-abdf-9e60f7b64c82" />
 _And after!_
 
@@ -53,4 +52,4 @@ Originally the level was going to have three large sections. However, after the 
 <img width="1174" height="545" alt="image" src="https://github.com/user-attachments/assets/2634a41d-eecf-4ae1-9c6f-19b4b8b4b530" />
 _The top view of the level. Notice how long it is even after half of it was removed_
 
-Overall I consider this to be a successful application of the design proces.
+Overall I consider this to be a successful application of the design process.
