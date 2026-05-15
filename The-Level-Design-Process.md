@@ -7,6 +7,10 @@ Since the theme of the level was around "adventurecore", which is intended to ev
 
 In the game, Lara Croft, the main character, advances through a largely linear series of "hub and spoke" points, with the player's primary tasks being ammo management, third-person combat and negotiating the various obstacles placed in their way by the game. While the world of the game is technically an island and there are various semi-open world areas and a hub world that allow for backtracking, the game is ultimately designed to guide the player through a fixed series of story beats. Since the game is trying to go for a sort of "traditional" "swashbuckling" adventure vibe, many of the levels have very narrow spaces, with environmental storytelling (such as a collapsing environemntal formation) being used to enhance the emotional impact of scenes. The story of each level is played out as the player plays as part of the game's audio, which prevents immersion-breaking cutscenes and is an interesting idea that could be adapted by this level. 
 
+<img width="1380" height="680" alt="image" src="https://github.com/user-attachments/assets/2eb557f4-67bc-4e08-ba44-c0f26036f0f9" />
+
+_Lara Croft during a combat encounter in Tomb Raider (2013)_
+
 ## City Escape (Sonic Adventure 2; 2001)
 Another source of inspiration was the first level of Sonic Adventure 2 (2001). This is a level where Sonic, in a fortuitious series of events, escapes from a plane, which is taking him to be imprisoned after being framed for theft and destruction of property. While this is perhaps a slightly strange plot for a video game series ostensibly aimed at children, it is largely simply used as a plot device to justify giving him a piece of metal to use as a skateboard, having him run downhill and then be attacked by a giant truck. The level was built off of the extremely inclined streets of San Francisco, which was the sometime home of some of the original series' developers at the time. 
 
@@ -19,17 +23,16 @@ The level has Sonic running downhill on a skateboard, destroying cars with pure 
 Adding to the concept (a blend of SA2 and Tomb Raider) it was also required to harmonise the level concept that I had created with the theme specified in the assignment, which was Indian adventurecore. I decided to study the architecture of Indian cities to blend it with the above concepts. India, being an extremely populous but relatively poor country, has some of the world's densest cities - Delhi exceeds 15,000 people per square kilometer, far higher than any comparable Western city. Since there is a lot of variation between different areas of India, since India is an extremely diverse country, I had to select an area of India to actually study - since I had decided to largely focus on the denser cities, I ended up studying New Delhi, Kolkata and Mumbai. 
 
 <img width="1000" height="667" alt="A street in New Delhi, India." src="https://github.com/user-attachments/assets/7e2d3c03-687c-421b-a762-e3f50abd9a6f" />
-
-This, with the other inspirations of Tomb Raider and City Escape, seemed like a sufficient base to advance off of, so I started to construct a nodemap for the level with these ideas in mind.
-
-
-
 _A street in New Delhi, India._
+
 
 The first aspect that immediately popped out to me was the extremely narrow streets; these streets can't be safe for many people to walk on solely because of the poor architecture and I wanted to achieve this feeling in my level. Another thing I wanted to achieve with the level is the very high numbers of electric wiring that can be seen; this isn't exactly a sustainable form of power infrastructure but definitely adds to the overall vibe of the level.
 
+The architecture and design of dense Indian cities with the other inspirations of Tomb Raider and City Escape, seemed like a sufficient base for a level design to build off of, so I started to construct a nodemap for the level with these ideas in mind. I decided that there would be three sections; the first section would incorporate the Sonic Adventure 2-type gameplay of running down a hill while being pursued; this idea would be logically extended by allowing the player to select one of two paths to follow, the high path and the low path; the high path would involve zipping through the buildings and would have more item rewards, but would be much harder to stay on and more dangerous - the low path would have many more low-end enemies and would be easier to stay on, but less rewarding so the player would have less equipment for the battles to come. The second part would be an exploration of alleys, kind of like a Tomb Raider level but also inspired by the Brazilian _favela_ level, _Takedown_, in _Call of Duty: Modern Warfare 2_ (2009), where there is a fairly long close-quarters combat encounter with enemies inside an open-plan, but extremely constricted, impromptu street. The third part would have involved a large city square that connected to a boss battle; it was going to allow the player to become more familiar with the environment that they would have found themslves in and would have used environmental storytelling to re-establish this.  
+
+
 # Playtesting
-I missed the first playtest due to negligence, however I was present at the second playtest and did provide a level that many people played. I was especially interested in feedback on the level that I had designed, as it seemed to be a very different concept to many of the other levels that had been proposed; I received a very mixed bag of reviews, partially due to how unpolished the level was. 
+I missed the first playtest due to negligence, however I was present at the second playtest and did provide a level that many people played. I was especially interested in feedback on the level that I had designed, as it seemed to be a very different concept to many of the other levels that had been proposed; I received a very mixed bag of reviews, partially due to how unpolished the level was. While the concept of the level was quite well liked, the actual implementation was flawed start of the level (involving having to quickly pick up
 
 # Summary
 Originally the level was going to have three large sections. However, after the second playtest, although not really in response to any particular piece of feedabck, it was decided that the level was too long, empty and boring, so the third section was entirely removed (the boss room being moved to the end of the second section and the second section was shortened; only the "two streets" section remained and the part leading up to it was severely shortened. This provided a tighter experience and reduced the boredom that the player felt, as they were not spending several minutes doing nothing. 
