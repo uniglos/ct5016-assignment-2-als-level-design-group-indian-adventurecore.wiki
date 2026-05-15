@@ -1,4 +1,4 @@
-This is a wiki about how I designed CT5016's Assignment 2 indian adventurecore level. Unfortunately I have no idea where Callum went, so it's just going to be me for now. 
+This is a wiki about how I designed CT5016's Assignment 2 Indian AdventureCore level. Unfortunately no help or attempt to design Level 2 was made by the other member of the team, so it is only me. 
 
 # Design Research
 
@@ -12,7 +12,7 @@ In the game, Lara Croft, the main character, advances through a largely linear s
 _Lara Croft during a combat encounter in Tomb Raider (2013)_
 
 ## City Escape (Sonic Adventure 2; 2001)
-Another source of inspiration was the first level of Sonic Adventure 2 (2001). This is a level where Sonic, in a fortuitious series of events, escapes from a plane, which is taking him to be imprisoned after being framed for theft and destruction of property. While this is perhaps a slightly strange plot for a video game series ostensibly aimed at children, it is largely simply used as a plot device to justify giving him a piece of metal to use as a skateboard, having him run downhill and then be attacked by a giant truck. The level was built off of the extremely inclined streets of San Francisco, which was the sometime home of some of the original series' developers at the time. 
+Another source of inspiration was the first level of Sonic Adventure 2 (2001) which I had played not long before starting this project. In this level, Sonic, in a fortuitious series of events, escapes from a plane, which is taking him to be imprisoned after being framed for theft and destruction of property. While this is perhaps a slightly strange plot for a video game series ostensibly aimed at children, it is largely simply used as a plot device to justify giving him a piece of metal to use as a skateboard, having him run downhill and then be attacked by a giant truck. The level was built off of the extremely inclined streets of San Francisco, which was the sometime home of some of the original series' developers at the time. 
 
 <img width="1058" height="1010" alt="image" src="https://github.com/user-attachments/assets/d80df7c4-f574-4626-9aae-000dd0edfb4d" />
 _An example of the streets of San Francisco_
