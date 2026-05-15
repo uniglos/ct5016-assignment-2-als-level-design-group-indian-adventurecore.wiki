@@ -44,10 +44,10 @@ _The rating of the overall level_
 
 One specific problem that was solved involved the start of the level. The start of the level, which immediately throwing the player into a combat encounter, was far too difficult. It was solved by adding an additional platform that allows the player to obtain their bearings and by reducing the number of enemies that they would immediately have to fight, as well as moving some of the ammo pickups to the start of the level.
 
-<img width="1157" height="542" alt="image" src="https://github.com/user-attachments/assets/80a57e90-2e96-4b52-a729-9220c3181f22" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/80a57e90-2e96-4b52-a729-9220c3181f22" />
 _Before the changes..._
 
-<img width="998" height="531" alt="image" src="https://github.com/user-attachments/assets/75a9b6c4-a2fd-4890-abdf-9e60f7b64c82" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/75a9b6c4-a2fd-4890-abdf-9e60f7b64c82" />
 _And after!_
 
 <img width="763" height="519" alt="image" src="https://github.com/user-attachments/assets/78909e47-f145-4003-9c1c-fa3fcaf8c217" />
