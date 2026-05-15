@@ -3,21 +3,16 @@ This is a wiki about how I designed CT5016's Assignment 2 indian adventurecore l
 # Design Research
 
 ## Tomb Raider (2013)
-Since the theme of the level was around "adventurecore", which is intended to evoke many of the well-known "adventure" series such as Indiana Jones, 
+Since the theme of the level was around "adventurecore", which is intended to evoke many of the well-known "adventure" series such as Indiana Jones, I decided to look at one of the most famous adventure video game series: Tomb Raider. Inspired by Indiana Jones, Prince of Persia and early 3D games such as Ultima Underworld and Virtua Fighter, it was initially released in 1997. However, while initially very successful, later reboots of the series were poorly received due to various factors and the series was eventually given a full reboot by Crystal Dynamics in 2013 to great success.
 
 ## City Escape (Sonic Adventure 2; 2001)
 Another source of inspiration was the first level of Sonic Adventure 2 (2001). This is a level where Sonic, in a fortuitious series of events, escapes from a plane, which is taking him to be imprisoned after being framed for theft and destruction of property. While this is perhaps a slightly strange plot for a video game series ostensibly aimed at children, it is largely simply used as a plot device to justify giving him a piece of metal to use as a skateboard, having him run downhill and then be attacked by a giant truck. The level was built off of the extremely inclined streets of San Francisco, which was the sometime home of some of the original series developers at the time. 
 
-
+<img width="1058" height="1010" alt="image" src="https://github.com/user-attachments/assets/d80df7c4-f574-4626-9aae-000dd0edfb4d" />
 
 # Concept Analysis
 
 # Playtesting
 
 # Summary
-
-
-
-
-
-
+Originally the level was going to have three large sections. However, after the second playtest, although not really in response to any particular piece of feedabck, it was decided that the level was too long, empty and boring, so the third section was entirely removed (the boss room being moved to the end of the second section and the second section was shortened; only the "two streets" section remained and the part leading up to it was severely shortened. This provided a tighter experience and reduced the amount of boredom that the player felt, as they were not spending several minutes doing nothing. 
