@@ -34,15 +34,23 @@ _The level's nodemap_
 # Playtesting
 I missed the first playtest due to negligence, however I was present at the second playtest and did provide a level that nine people played and submitted feedback for. I was especially interested in feedback on the level that I had designed, as it seemed to be a very different concept to many of the other levels that had been proposed; I received a very mixed bag of reviews, partially due to how unpolished the level was; the average rating that was given to the level was a mediocre 5.89, lower than Assignment 1's ridiculous nuclear bomb themed level, due to the implementaqtion of the level being flawed. While the concept of the level was quite well liked; almost everyone agreed that the ramp and downhill section of the level was the best. Therefore it was decided to emphasise this aspect of the level over the others.
 
-One specific problem that was solved involved the start of the level. The start of the level, which immediately throwing the player into a combat encounter, was de. It was solved by adding an additional platform that allows the player to obtain their bearings and by reducing the number of enemies that they would immediately have to fight.
-
-
-
 <img width="539" height="426" alt="image" src="https://github.com/user-attachments/assets/54f76278-ca21-4d7f-9bc4-5309d1dfe325" />
 
 _The feedback as to the best part of the level_
 
- 
+One specific problem that was solved involved the start of the level. The start of the level, which immediately throwing the player into a combat encounter, was far too difficult. It was solved by adding an additional platform that allows the player to obtain their bearings and by reducing the number of enemies that they would immediately have to fight, as well as moving some of the ammo pickups to the start of the level.
+
+<img width="1157" height="542" alt="image" src="https://github.com/user-attachments/assets/80a57e90-2e96-4b52-a729-9220c3181f22" />
+_Before the changes..._
+
+
+<img width="998" height="531" alt="image" src="https://github.com/user-attachments/assets/75a9b6c4-a2fd-4890-abdf-9e60f7b64c82" />
+_And after!_
 
 # Summary
-Originally the level was going to have three large sections. However, after the second playtest, although not really in response to any particular piece of feedabck, it was decided that the level was too long, empty and boring, so the third section was entirely removed (the boss room being moved to the end of the second section and the second section was shortened; only the "two streets" section remained and the part leading up to it was severely shortened. This provided a tighter experience and reduced the boredom that the player felt, as they were not spending several minutes doing nothing. 
+Originally the level was going to have three large sections. However, after the second playtest, although not really in response to any particular piece of feedabck, it was decided that the level was too long, empty and boring, so the third section was entirely removed (the boss room being moved to the end of the second section and the second section was shortened; only the "two streets" section remained and the part leading up to it was severely shortened. This provided a tighter experience and reduced the boredom that the player felt, as they were not spending several minutes doing nothing. Later on this was shortened even more to try and maximise the number of combat encounters, so the final map of the level (using the Unreal Engine "top" view) looked like this:
+
+<img width="1174" height="545" alt="image" src="https://github.com/user-attachments/assets/2634a41d-eecf-4ae1-9c6f-19b4b8b4b530" />
+_The top view of the level. Notice how long it is even after half of it was removed_
+
+Overall I consider this to be a successful application of the design proces.
